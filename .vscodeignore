@@ -44,3 +44,10 @@ diff.txt
 .changeset/**
 data/**
 .markdownlint.jsonc
+PLAN-*.md
+scripts/**
+docs/**
+mkdocs.yml
+pyproject.toml
+uv.lock
+.python-version
